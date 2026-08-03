@@ -31,5 +31,54 @@ public class HelloWorld {
         // we want to know the index of the first occurrence of a character in a string, we can use the .indexOf() method on a string.), .charAt()(The .charAt() method returns the character located at the String‘s specified index),
         //.substring()(There may be times when we only want a part of a string. In such cases, we may want to extract a substring from a string.), .toUpperCase() and .toLowerCase()
         //(There will be times when we have a word in a case other than what we need it in: .toUpperCase(): returns the string value converted to uppercase and .toLowerCase(): returns the string value converted to lowercasea)
+        
+        // to declare an array: int[] lottoNumbers; String[] clothingItems;
+        //to declare an populated array, the values must be contained within curly brackets and separeted by commas: int[] lottoNumbers = {12, 29, 4, 38, 3}; String[] clothingItems = {"Huipil", "Beanie", "Kimono", "Sari"};
+        //to access an individual element: String[] clothingItems = {"Huipil", "Beanie", "Kimono", "Sari"}; System.out.println(clothingItems[2]); and it prints Kimono.
+        //To change a value, select the element via its index and use the assignment operator to set a new value: clothingItems[1] = "Sweater"; System.out.println(clothingItems[1]);
+        //Arrays can be declared as empty and populated at a later time: dataType[] emptyArrayName = new dataType[number of elements in array];
+        /*To traverse an array, use a for loop to iterate from 0 to one less than the length of the array. Inside the loop, use the loop control variable to access the element at the current index:
+        int[] lottoNumbers = {12, 29, 4, 38, 3};
+        for (int i = 0; i < lottoNumbers.length; i++) {
+        // Output the current index value:
+            System.out.println(lottoNumbers[i]);
+        }
+        Prints:
+        12
+        29
+        4
+        38
+        3
+         */
+        /*for-each 
+        int[] lottoNumbers = {12, 29, 4, 38, 3};
+        for (int num: lottoNumbers) {
+            System.out.println(num);
+        }
+        */
+
+        /*2D Arrays
+        To declare: int[][] nums;
+        To declare and populate: int[][] nums = {{10, 9, 8}, {7, 6, 5}, {4, 3, 2}}; 
+        Accessing an Element: System.out.println(nums[0][1]);
+        Updating: letters[1][1] = 'b';
+        Creating an empty 2D Array: int[][] intArray = new int[2][3];
+        Row-Major Order:
+        char[][] letters = {{'A', 'a'}, {'B', 'b'}, {'C', 'c'}};
+        for (int i = 0; i < letters.length; i++){  
+            for (int j = 0; j < letters[0].length; j++){
+                System.out.print(letters[i][j]);
+            }
+        }
+
+        Column-major order:
+        char[][] letters = {{'A', 'a'}, {'B', 'b'}, {'C', 'c'}};
+
+        for (int i = 0; i < letters[0].length; i++){
+            for (int j = 0; j < letters.length; j++){
+                System.out.print(letters[j][i]);
+            }
+        }
+        */
     }
 }
